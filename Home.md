@@ -13,3 +13,10 @@ In general the [Sprite Accelerator Library](https://github.com/zigon15/Sprite-Ac
 
 ## Verilog Code
 The [Base Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog) contains the SPI Slave driver as well as various other files that link all the files together. Sprite memory manipulation is done in the [Sprite Accelerator Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/SpriteAccelerator). The [Vga Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/Vga) contains the code that drives the VGA output from one of the two frame buffers
+
+## Questions
+If you have any questions feel free to contact me. 
+
+***
+
+I didn't really intend to release this code and it was my first attempt at making a Sprite Accelerator so the code isn't very good. I am working on [Sprite Accelerator 2.0](https://github.com/zigon15/Sprite-Accelerator-2.0) at the moment which will be better documented and have more features.
