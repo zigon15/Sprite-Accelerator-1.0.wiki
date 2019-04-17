@@ -12,6 +12,4 @@ The [Verilog](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Veri
 In general the [Sprite Accelerator Library](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino/libraries/SpriteAccelerator) contains code for creating low level objects whereas the [Game Engine Library](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino/libraries/GameEngine) provides a layer of abstraction for some objects.
 
 ## Verilog Code
-The [Base Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog) contains the SPI Slave driver as well as various other files that link all the files together.
-The [Sprite Accelerator Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/SpriteAccelerator) contains the verilog code that directly manipulates sprite memory.
-[Vga Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/Vga) contains the code that drives the VGA output from one of the two frame buffers
+The [Base Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog) contains the SPI Slave driver as well as various other files that link all the files together. Sprite memory manipulation is done in the [Sprite Accelerator Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/SpriteAccelerator). The [Vga Folder](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog/Vga) contains the code that drives the VGA output from one of the two frame buffers
