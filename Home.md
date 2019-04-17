@@ -6,8 +6,7 @@
 * Several Male to Female Jumper Wires
 
 ## Code Overview
-The [Verilog](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog) folder contains all the verilog code need for the Sprite Accelerator.
-The[Arduino](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino) folder contains the required Arduino libraries and a [example](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino/GameEngineTest) Arduino sketch. The example can be ignored as it used a lot of prerequisites but can still be used to see how some of the functions are used.
+The [Verilog](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Verilog) folder contains all the verilog code need for the Sprite Accelerator. The [Arduino](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino) folder contains the required Arduino libraries and an [example](https://github.com/zigon15/Sprite-Accelerator-1.0/tree/master/Arduino/GameEngineTest) Arduino sketch. The example can be ignored as it used a lot of prerequisites but can still be used to see how some of the functions are used.
 
 
 
