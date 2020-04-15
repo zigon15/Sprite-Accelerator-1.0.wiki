@@ -19,4 +19,4 @@ If you have any questions feel free to contact me.
 
 ***
 
-I didn't really intend to release this code and it was my first attempt at making a Sprite Accelerator so the code isn't very good. I am working on [Sprite Accelerator 2.0](https://github.com/zigon15/Sprite-Accelerator-2.0) at the moment which will be better documented and have more useful features.
+I didn't really intend to release this code and it was my first attempt at making a Sprite Accelerator so the code isn't very good.
